@@ -1,0 +1,43 @@
+.box1 {
+    position: absolute;
+    top: 150px;
+    left: 420px;
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    background-color: blue;
+    z-index: 1;
+
+}
+
+.box2 {
+    position: absolute;
+    top: 250px;
+    left: 550px;
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    background-color: red;
+    z-index: 2;
+
+}
+
+.box3 {
+    position: absolute;
+    top: 150px;
+    left: 200px;
+    width: 200px;
+    height: 200px;
+    background-color:green;
+    z-index: 3;
+}
+
+.box4 {
+    position: absolute;
+    top: 250px;
+    left: 300px;
+    width: 200px;
+    height: 200px;
+    background-color:yellow;
+    z-index: 4;
+}
